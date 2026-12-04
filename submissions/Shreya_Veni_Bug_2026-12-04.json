@@ -1,0 +1,8 @@
+{
+  "fellow": "Shreya Veni",
+  "github": "concatenate-this",
+  "type": "Bug",
+  "title": "Fix platform-specific MicroPython UART configuration",
+  "link": "https://github.com/vicharak-in/shrike/pull/152",
+  "date": "2026-12-04"
+}
