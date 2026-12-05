@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-11-26 05:35 UTC
+# Submissions by Fellow - 2026-12-05 10:14 UTC
 
-_Total: 66 accepted submissions across 23/69 fellows_
+_Total: 67 accepted submissions across 23/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -89,8 +89,9 @@ _Total: 66 accepted submissions across 23/69 fellows_
 - [Project] Perch — Passive Environmental Radio Census for ShrikeFi (receive-only 802.11 management-frame auditor) (2026-10-13) - https://github.com/Geneticscrol/perch - 70 pts - `Saksham_Sud_Project_2026-10-13.json`
 - [PurchaseProof] Shrike Lite + ShrikeFi purchase proof, Order #6325 (2026-10-05) - https://raw.githubusercontent.com/Geneticscrol/vicharak-fellowship-tracker/proof-assets/proofs/Saksham_Sud_proof.png - 0 pts - `Saksham_Sud_PurchaseProof_2026-10-05.json`
 
-## Shreya Veni - 2 submission(s), 40 pts
+## Shreya Veni - 3 submission(s), 65 pts
 - [Blog] Why is there an FPGA sitting next to my ESP32? (2026-10-22) - https://medium.com/@shreyadoesstuff/why-is-there-an-fpga-sitting-next-to-my-esp32-64a1f7263e43 - 40 pts - `Shreya_Veni_Blog_2026-10-22.json`
+- [Bug] Fix platform-specific MicroPython UART configuration (2026-12-04) - https://github.com/vicharak-in/shrike/pull/152 - 25 pts - `Shreya_Veni_Bug_2026-12-04.json`
 - [PurchaseProof] ShrikeFi purchase proof (2026-10-03) - https://github.com/user-attachments/assets/9132479f-a3f6-4c4f-aa98-1484a388c49d - 0 pts - `Shreya_Veni_PurchaseProof_2026-10-03.json`
 
 ## Sumit Maheshwari - 1 submission(s), 0 pts

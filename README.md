@@ -108,7 +108,7 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-11-26 05:35 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-05 10:14 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
@@ -125,7 +125,7 @@ _Updated 2026-11-26 05:35 UTC - Threshold 250 - 15/69 with points_
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | **90** | BELOW |
 | 13 | [ANNESTIO PIETY CASTANHA](allocations/ANNESTIO_PIETY_CASTANHA.md) | @apcetc | YES | **70** | BELOW |
-| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | **40** | BELOW |
+| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | **65** | BELOW |
 | 15 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | **40** | BELOW |
 | 16 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | **0** | BELOW |
 | 17 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | **0** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-11-26 05:35 UTC — 12 approved, 0 in review_
+_Updated 2026-12-05 10:14 UTC — 12 approved, 3 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -159,7 +159,11 @@ _Updated 2026-11-26 05:35 UTC — 12 approved, 0 in review_
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
 
 ### In Review (open PRs)
-_None._
+| Fellow | Project | PR | Opened |
+|---|---|---|---|
+| Harshit Kumar Sharma | ShrikeGFX-HDL | PR #125 | 2026-11-25 |
+| Saksham Sud | Cloakshrike (ShrikeFi pocket VPN router) https://github.com/Geneticscrol/cloakshrike | PR #128 | 2026-11-29 |
+| Vaibhav Santosh Tiwari | Shrike Melody Box (FPGA Music Player, No CPU) | PR #126 | 2026-11-26 |
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
 <!-- PROJECTS_END -->

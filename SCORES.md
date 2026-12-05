@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-11-26 05:35 UTC
+# Fellowship Scores - 2026-12-05 10:14 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
@@ -17,7 +17,7 @@ Threshold: 250 (ELIGIBLE >= 250)
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | 0 | 0 | 0 | 0 | 0 | 2 | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | 0 | 0 | 0 | 0 | 0 | 1 | **90** | BELOW |
 | 13 | [ANNESTIO PIETY CASTANHA](allocations/ANNESTIO_PIETY_CASTANHA.md) | @apcetc | YES | 1 | 0 | 0 | 0 | 0 | 0 | **70** | BELOW |
-| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | 0 | 0 | 1 | 0 | 0 | 0 | **40** | BELOW |
+| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | 0 | 0 | 1 | 0 | 0 | 1 | **65** | BELOW |
 | 15 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | 0 | 0 | 0 | 1 | 0 | 0 | **40** | BELOW |
 | 16 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 17 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |

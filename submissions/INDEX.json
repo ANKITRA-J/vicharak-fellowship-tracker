@@ -505,6 +505,15 @@
       "for_type": ""
     },
     {
+      "type": "Bug",
+      "points": 25,
+      "title": "Fix platform-specific MicroPython UART configuration",
+      "link": "https://github.com/vicharak-in/shrike/pull/152",
+      "date": "2026-12-04",
+      "file": "Shreya_Veni_Bug_2026-12-04.json",
+      "for_type": ""
+    },
+    {
       "type": "PurchaseProof",
       "points": 0,
       "title": "ShrikeFi purchase proof",
