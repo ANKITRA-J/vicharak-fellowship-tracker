@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-12-08 12:12 UTC
+# Fellowship Scores - 2026-12-08 12:16 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
@@ -6,8 +6,8 @@ Threshold: 250 (ELIGIBLE >= 250)
 |---:|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 3 | 0 | 1 | **400** | ELIGIBLE |
 | 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 2 | 1 | 2 | 0 | 1 | **360** | ELIGIBLE |
-| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 2 | 3 | 0 | 0 | 0 | 0 | **260** | ELIGIBLE |
-| 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 1 | 1 | 0 | 0 | **220** | BELOW |
+| 3 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 2 | 1 | 0 | 0 | **260** | ELIGIBLE |
+| 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 2 | 3 | 0 | 0 | 0 | 0 | **260** | ELIGIBLE |
 | 5 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | 1 | 1 | 0 | 1 | 0 | 0 | **150** | BELOW |
 | 6 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | 2 | 0 | 0 | 0 | 0 | 0 | **140** | BELOW |
 | 7 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | 0 | 0 | 1 | 1 | 0 | 1 | **130** | BELOW |

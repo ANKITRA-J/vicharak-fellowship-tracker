@@ -545,6 +545,15 @@
       "for_type": ""
     },
     {
+      "type": "Blog",
+      "points": 40,
+      "title": "A Music Box in FPGA Logic, With No CPU",
+      "link": "https://ogbox.me/blog/melody.html",
+      "date": "2026-11-26",
+      "file": "Vaibhav_Santosh_Tiwari_Blog_2026-11-26.json",
+      "for_type": ""
+    },
+    {
       "type": "Project",
       "points": 70,
       "title": "Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK)",

@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-08 12:12 UTC
+# Submissions by Fellow - 2026-12-08 12:16 UTC
 
-_Total: 68 accepted submissions across 23/69 fellows_
+_Total: 69 accepted submissions across 23/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -97,8 +97,9 @@ _Total: 68 accepted submissions across 23/69 fellows_
 ## Sumit Maheshwari - 1 submission(s), 0 pts
 - [PurchaseProof] Just got a brand new development board from Vicharak (2026-10-06) - https://lnkd.in/p/gFtzT9YD - 0 pts - `Sumit_Maheshwari_PurchaseProof_2026-10-06.json`
 
-## Vaibhav Santosh Tiwari - 5 submission(s), 220 pts
+## Vaibhav Santosh Tiwari - 6 submission(s), 260 pts
 - [Blog] Bare-Metal Firmware on the RP2040 Without the Pico SDK (2026-11-21) - https://ogbox.me/blog/baremetal.html - 40 pts - `Vaibhav_Santosh_Tiwari_Blog_2026-11-21.json`
+- [Blog] A Music Box in FPGA Logic, With No CPU (2026-11-26) - https://ogbox.me/blog/melody.html - 40 pts - `Vaibhav_Santosh_Tiwari_Blog_2026-11-26.json`
 - [Project] Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK) (2026-10-29) - https://github.com/orignalbox/shrike-bare-metal - 70 pts - `Vaibhav_Santosh_Tiwari_Project_2026-10-29.json`
 - [Project] Shrike Melody Box — FPGA Music Player with No CPU (2026-11-26) - https://github.com/orignalbox/shrike-melody-box - 70 pts - `Vaibhav_Santosh_Tiwari_Project_2026-11-26.json`
 - [PurchaseProof] Purchase proof - Shrike Lite, Order #6489 (2026-10-03) - https://raw.githubusercontent.com/orignalbox/vicharak-fellowship-tracker/proof-assets/Vaibhav_Santosh_Tiwari_proof.png - 0 pts - `Vaibhav_Santosh_Tiwari_PurchaseProof_2026-10-03.json`
