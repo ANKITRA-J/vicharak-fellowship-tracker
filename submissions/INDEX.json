@@ -329,6 +329,15 @@
       "for_type": ""
     },
     {
+      "type": "Bug",
+      "points": 25,
+      "title": "Broken link to deleted Projects/fibonaci_fpga in docs/RP2040vsFPGA.md (#134)",
+      "link": "https://github.com/vicharak-in/shrike/issues/134",
+      "date": "2026-11-30",
+      "file": "Nathan_Mathews_Bug_2026-11-30.json",
+      "for_type": ""
+    },
+    {
       "type": "Project",
       "points": 70,
       "title": "Tiny ILA for Shrike",

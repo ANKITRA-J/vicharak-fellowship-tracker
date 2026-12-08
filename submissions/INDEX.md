@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-08 12:20 UTC
+# Submissions by Fellow - 2026-12-08 12:21 UTC
 
-_Total: 70 accepted submissions across 23/69 fellows_
+_Total: 71 accepted submissions across 23/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -57,8 +57,9 @@ _Total: 70 accepted submissions across 23/69 fellows_
 ## MAJJI BHANU PRAKASH - 1 submission(s), 0 pts
 - [PurchaseProof] PurchaseProof (2026-10-07) - https://drive.google.com/file/d/1CDshSAe84N0fkmZvA8rQyvRSKdjuD4up/view?usp=drivesdk - 0 pts - `MAJJI_BHANU_PRAKASH_Purchaseproof_2026-10-09.json`
 
-## Nathan Mathews - 3 submission(s), 110 pts
+## Nathan Mathews - 4 submission(s), 135 pts
 - [Blog] PRNGs on a Shrike-Lite Devboard (2026-10-09) - https://docs.google.com/document/d/1MP8t0d4zSxcjxD-0ID6zmkhGox1zfDe8YlOHhGU3rw4/edit?usp=sharing - 40 pts - `Nathan_Mathews_Blog_2026-10-09.json`
+- [Bug] Broken link to deleted Projects/fibonaci_fpga in docs/RP2040vsFPGA.md (#134) (2026-11-30) - https://github.com/vicharak-in/shrike/issues/134 - 25 pts - `Nathan_Mathews_Bug_2026-11-30.json`
 - [Project] Tiny ILA for Shrike (2026-10-21) - https://github.com/Deagle2/shrike-traces - 70 pts - `Nathan_Mathews_Project_2026-10-21.json`
 - [PurchaseProof] Purchase proof - Shrike Lite, Order #3967 (2026-10-03) - https://drive.google.com/file/d/146DsJhh7G3UF64aGUQF1zYtZObXwhnUl/view - 0 pts - `Nathan_Mathews_PurchaseProof_2026-10-03.json`
 

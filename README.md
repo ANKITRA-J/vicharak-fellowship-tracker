@@ -108,7 +108,7 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-08 12:20 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-08 12:21 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
@@ -118,9 +118,9 @@ _Updated 2026-12-08 12:20 UTC - Threshold 250 - 15/69 with points_
 | 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **260** | ELIGIBLE |
 | 5 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | **210** | BELOW |
 | 6 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | **150** | BELOW |
-| 7 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **130** | BELOW |
-| 8 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | **110** | BELOW |
-| 9 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **110** | BELOW |
+| 7 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **135** | BELOW |
+| 8 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **130** | BELOW |
+| 9 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | **110** | BELOW |
 | 10 | [Revand Pradeep](allocations/Revand_Pradeep.md) | @revx5 | YES | **110** | BELOW |
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | **90** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-08 12:20 UTC — 14 approved, 2 in review_
+_Updated 2026-12-08 12:21 UTC — 14 approved, 2 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
