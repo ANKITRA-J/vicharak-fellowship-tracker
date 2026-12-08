@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-08 12:16 UTC
+# Submissions by Fellow - 2026-12-08 12:20 UTC
 
-_Total: 69 accepted submissions across 23/69 fellows_
+_Total: 70 accepted submissions across 23/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -84,9 +84,10 @@ _Total: 69 accepted submissions across 23/69 fellows_
 - [PurchaseProof] Vicharak Kit Purchase Proof (2026-10-20) - https://drive.google.com/drive/folders/14tWHuu1n-5U8KMOqeQ7zrWIszjdGWbXe?usp=sharing - 0 pts - `Rujul_Rajeev_Rumale_PurchaseProof_2026-10-20.json`
 - [X] X Fellowship Announcement draft First post (2026-10-21) - https://docs.google.com/document/d/1Rvc4D2nGtCmJ6Kf41bTGzvQwnRWxOxn54YWQSsxgKlQ/edit?usp=sharing - 40 pts - `Rujul_Rajeev_Rumale_X_2026-10-21.json`
 
-## Saksham Sud - 3 submission(s), 140 pts
+## Saksham Sud - 4 submission(s), 210 pts
 - [Project] ShrikeFi BLE find-my-board tag (iBeacon + Find Me + last-seen map) (2026-10-06) - https://github.com/Geneticscrol/shrikefi-ble-tag - 70 pts - `Saksham_Sud_Project_2026-10-06.json`
 - [Project] Perch — Passive Environmental Radio Census for ShrikeFi (receive-only 802.11 management-frame auditor) (2026-10-13) - https://github.com/Geneticscrol/perch - 70 pts - `Saksham_Sud_Project_2026-10-13.json`
+- [Project] Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch) (2026-11-29) - https://github.com/Geneticscrol/cloakshrike - 70 pts - `Saksham_Sud_Project_2026-11-29.json`
 - [PurchaseProof] Shrike Lite + ShrikeFi purchase proof, Order #6325 (2026-10-05) - https://raw.githubusercontent.com/Geneticscrol/vicharak-fellowship-tracker/proof-assets/proofs/Saksham_Sud_proof.png - 0 pts - `Saksham_Sud_PurchaseProof_2026-10-05.json`
 
 ## Shreya Veni - 3 submission(s), 65 pts

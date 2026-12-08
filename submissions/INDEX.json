@@ -485,6 +485,15 @@
       "for_type": ""
     },
     {
+      "type": "Project",
+      "points": 70,
+      "title": "Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch)",
+      "link": "https://github.com/Geneticscrol/cloakshrike",
+      "date": "2026-11-29",
+      "file": "Saksham_Sud_Project_2026-11-29.json",
+      "for_type": ""
+    },
+    {
       "type": "PurchaseProof",
       "points": 0,
       "title": "Shrike Lite + ShrikeFi purchase proof, Order #6325",
