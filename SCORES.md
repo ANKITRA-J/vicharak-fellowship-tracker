@@ -1,11 +1,11 @@
-# Fellowship Scores - 2026-12-08 12:26 UTC
+# Fellowship Scores - 2026-12-08 12:29 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
 | Rank | Fellow | GitHub | Kit | Project | LinkedIn | Blog | X | Workshop | Other | Total | Status |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 3 | 0 | 1 | **400** | ELIGIBLE |
-| 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 2 | 1 | 2 | 0 | 1 | **360** | ELIGIBLE |
+| 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 3 | 1 | 2 | 0 | 1 | **400** | ELIGIBLE |
+| 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 3 | 0 | 1 | **400** | ELIGIBLE |
 | 3 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 2 | 1 | 0 | 0 | **260** | ELIGIBLE |
 | 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 2 | 3 | 0 | 0 | 0 | 0 | **260** | ELIGIBLE |
 | 5 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | 3 | 0 | 0 | 0 | 0 | 0 | **210** | BELOW |
