@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-08 12:24 UTC
+# Submissions by Fellow - 2026-12-08 12:26 UTC
 
-_Total: 72 accepted submissions across 23/69 fellows_
+_Total: 73 accepted submissions across 24/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -37,6 +37,9 @@ _Total: 72 accepted submissions across 23/69 fellows_
 ## ANNESTIO PIETY CASTANHA - 2 submission(s), 70 pts
 - [Project] ShrikeFi 16-bit Multicycle CPU (2026-10-12) - https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 - 70 pts - `ANNESTIO_PIETY_CASTANHA_Project_2026-10-12.json`
 - [PurchaseProof] Vicharak Kit Purchase Proof (2026-10-03) - https://raw.githubusercontent.com/apcetc/Vicharak_Campus_Fellowship_APC-/main/submissions/purchase_proof/INVOICE_APC.png - 0 pts - `ANNESTIO_PIETY_CASTANHA_PurchaseProof_2026-10-03.json`
+
+## Arjun A - 1 submission(s), 0 pts
+- [PurchaseProof] ShrikeFi purchase proof (2026-12-06) - https://drive.google.com/file/d/1GxjPxUM5smAFr3xutcloVR6dsncRDj9r/view?usp=sharing - 0 pts - `Arjun_A_PurchaseProof_2026-12-06.json`
 
 ## Dev Kumar Singh - 2 submission(s), 90 pts
 - [Diwali project] Lighting control demonstration using relay and shrike-lite (2026-11-16) - https://github.com/2232def/rp2040_relay_led_pattern_controller - 90 pts - `Dev_Kumar_Singh_Project_2026-11-16.json`

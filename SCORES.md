@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-12-08 12:24 UTC
+# Fellowship Scores - 2026-12-08 12:26 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
@@ -29,7 +29,7 @@ Threshold: 250 (ELIGIBLE >= 250)
 | 23 | [Anusheel Singh](allocations/Anusheel_Singh.md) | @anusheelsingh12 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 24 | [Arafat Babar](allocations/Arafat_Babar.md) | @arafatbabar | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 25 | [Arijit Ghosh](allocations/Arijit_Ghosh.md) | @ari-jit | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 26 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 26 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 27 | [Arush Dwivedi](allocations/Arush_Dwivedi.md) | @arushdwivedi11 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 28 | [Aryan Malhotra](allocations/Aryan_Malhotra.md) | @aryan514 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 29 | [Ashish Kumar Pal](allocations/Ashish_Kumar_Pal.md) | @jipal5212-wq | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
