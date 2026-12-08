@@ -338,6 +338,15 @@
       "for_type": ""
     },
     {
+      "type": "Documentation contribution",
+      "points": 30,
+      "title": "vicharak-in/shrike docs (PR #138)",
+      "link": "https://github.com/vicharak-in/shrike/pull/138",
+      "date": "2026-11-30",
+      "file": "Nathan_Mathews_Documentation_contribution_2026-11-30.json",
+      "for_type": ""
+    },
+    {
       "type": "Project",
       "points": 70,
       "title": "Tiny ILA for Shrike",
